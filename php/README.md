@@ -1,6 +1,6 @@
 # Math Calculator API - PHP Package
 
-Math Calculator performs mathematical operations including arithmetic, number properties, base conversions, and expression evaluation.
+Math Calculator performs mathematical operations including arithmetic, number properties, base conversions, and expression evaluation. Decimal results are rounded to 15 significant digits, as a calculator shows them, so 0.1 + 0.2 returns 0.3.
 
 ## Installation
 
@@ -73,15 +73,10 @@ $client = new Client(
   "status": "ok",
   "error": null,
   "data": {
-    "result": 15,
     "operation": "add",
-    "input": {
-      "a": 10,
-      "b": 5
-    },
-    "steps": [
-      "10 + 5 = 15"
-    ]
+    "a": 10,
+    "b": 5,
+    "result": 15
   }
 }
 ```
