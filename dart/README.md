@@ -1,6 +1,6 @@
 # Math Calculator API - Dart/Flutter Client
 
-Math Calculator performs mathematical operations including arithmetic, number properties, base conversions, and expression evaluation.
+Math Calculator performs mathematical operations including arithmetic, number properties, base conversions, and expression evaluation. Decimal results are rounded to 15 significant digits, as a calculator shows them, so 0.1 + 0.2 returns 0.3.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_math.svg)](https://pub.dev/packages/apiverve_math)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_math: ^1.2.6
+  apiverve_math: ^1.2.7
 ```
 
 Then run:
@@ -54,15 +54,10 @@ void main() async {
   "status": "ok",
   "error": null,
   "data": {
-    "result": 15,
     "operation": "add",
-    "input": {
-      "a": 10,
-      "b": 5
-    },
-    "steps": [
-      "10 + 5 = 15"
-    ]
+    "a": 10,
+    "b": 5,
+    "result": 15
   }
 }
 ```

@@ -56,38 +56,23 @@ class PremiumInfo {
 /// Response data for the Math Calculator API.
 
 class MathData {
-  num? result;
   String? operation;
-  MathDataInput? input;
-  List<String>? steps;
+  num? a;
+  num? b;
+  num? result;
 
   MathData({
-    this.result,
     this.operation,
-    this.input,
-    this.steps,
+    this.a,
+    this.b,
+    this.result,
   });
 
   factory MathData.fromJson(Map<String, dynamic> json) => MathData(
-      result: json['result'],
       operation: json['operation'],
-      input: json['input'] != null ? MathDataInput.fromJson(json['input']) : null,
-      steps: (json['steps'] as List?)?.cast<String>(),
-    );
-}
-
-class MathDataInput {
-  num? a;
-  num? b;
-
-  MathDataInput({
-    this.a,
-    this.b,
-  });
-
-  factory MathDataInput.fromJson(Map<String, dynamic> json) => MathDataInput(
       a: json['a'],
       b: json['b'],
+      result: json['result'],
     );
 }
 
