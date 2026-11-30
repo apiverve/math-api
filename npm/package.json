@@ -1,7 +1,7 @@
 {
   "name": "@apiverve/math",
-  "version": "1.2.6",
-  "description": "Math Calculator performs mathematical operations including arithmetic, number properties, base conversions, and expression evaluation.",
+  "version": "1.2.7",
+  "description": "Math Calculator performs mathematical operations including arithmetic, number properties, base conversions, and expression evaluation. Decimal results are rounded to 15 significant digits, as a calculator shows them, so 0.1 + 0.2 returns 0.3.",
   "main": "index.js",
   "types": "index.d.ts",
   "sideEffects": false,
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }

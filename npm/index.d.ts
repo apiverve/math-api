@@ -25,15 +25,10 @@ declare module '@apiverve/math' {
 
 
   interface MathCalculatorData {
-      result:    number | null;
       operation: null | string;
-      input:     Input;
-      steps:     (null | string)[];
-  }
-  
-  interface Input {
-      a: number | null;
-      b: number | null;
+      a:         number | null;
+      b:         number | null;
+      result:    number | null;
   }
 
   export default class mathWrapper {

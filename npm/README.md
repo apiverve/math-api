@@ -1,6 +1,6 @@
 # Math Calculator API
 
-Math Calculator performs mathematical operations including arithmetic, number properties, base conversions, and expression evaluation.
+Math Calculator performs mathematical operations including arithmetic, number properties, base conversions, and expression evaluation. Decimal results are rounded to 15 significant digits, as a calculator shows them, so 0.1 + 0.2 returns 0.3.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/math.svg)](https://www.npmjs.com/package/@apiverve/math)
 
@@ -125,15 +125,10 @@ async function makeRequest() {
   "status": "ok",
   "error": null,
   "data": {
-    "result": 15,
     "operation": "add",
-    "input": {
-      "a": 10,
-      "b": 5
-    },
-    "steps": [
-      "10 + 5 = 15"
-    ]
+    "a": 10,
+    "b": 5,
+    "result": 15
   }
 }
 ```
