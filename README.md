@@ -1,6 +1,6 @@
 # [Math Calculator API](https://apiverve.com/marketplace/math?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Math Calculator performs mathematical operations including arithmetic, number properties, base conversions, and expression evaluation.
+Math Calculator performs mathematical operations including arithmetic, number properties, base conversions, and expression evaluation. Decimal results are rounded to 15 significant digits, as a calculator shows them, so 0.1 + 0.2 returns 0.3.
 
 The Math Calculator API provides a simple, reliable way to integrate math calculator functionality into your applications. Built for developers who need production-ready math calculator capabilities without the complexity of building from scratch.
 
@@ -221,15 +221,10 @@ A real response from the Math Calculator API:
   "status": "ok",
   "error": null,
   "data": {
-    "result": 15,
     "operation": "add",
-    "input": {
-      "a": 10,
-      "b": 5
-    },
-    "steps": [
-      "10 + 5 = 15"
-    ]
+    "a": 10,
+    "b": 5,
+    "result": 15
   }
 }
 ```
