@@ -32,26 +32,17 @@ namespace APIVerve.API.MathCalculator
 
     public partial class Data
     {
-        [JsonProperty("result")]
-        public long? Result { get; set; }
-
         [JsonProperty("operation")]
         public string Operation { get; set; }
 
-        [JsonProperty("input")]
-        public Input Input { get; set; }
-
-        [JsonProperty("steps")]
-        public string[] Steps { get; set; }
-    }
-
-    public partial class Input
-    {
         [JsonProperty("a")]
         public long? A { get; set; }
 
         [JsonProperty("b")]
         public long? B { get; set; }
+
+        [JsonProperty("result")]
+        public long? Result { get; set; }
     }
 
     public partial class Premium
